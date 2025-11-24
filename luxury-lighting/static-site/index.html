@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Luxury Lighting — Product Showcase</title>
+  <meta name="description" content="A stylish, visually appealing lighting product showcase and interior décor solutions site.">
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-JnM8JKP6+HqZB9Pvh7+vQ6v5CjEsX95v6k8t6gfp0ZsGm+gWcM0Ft8Iq7PAhLhXv" crossorigin="anonymous">
+ <!-- <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">-->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <div class="nav">
+        <nav >
+  <ul>
+    <li><a href="#home" class="tab-link " data-tab="home">Home</a></li>
+    <li><a href="#about" class="tab-link" data-tab="about">About</a></li>
+    <li><a href="#gallery" class="tab-link" data-tab="gallery">Gallery</a></li>
+    <li><a href="#blog" class="tab-link" data-tab="blog">Blog</a></li>
+    <li><a href="#contact" class="tab-link" data-tab="contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="tab-contents">
+  <section id="home" class="tab-content"> </section>
+  <section id="about" class="tab-content"></section>
+  <section id="gallery" class="tab-content"></section>
+  <section id="blog" class="tab-content"></section>
+  <section id="contact" class="tab-content"></section>
+</div>
+
+        <!--<div style="display:flex;gap:50px;align-items:center">
+          <div class="muted" style="font-size:20px">Call: +251-951135550</div>
+          <button class="cta" onclick="scrollToSection('contact')">Book a Visit</button>
+        </div>-->
+      </div>
+
+    </header>
+
+    <!-- ============================= -->
+<!--      BOOTSTRAP HERO AREA      -->
+<!-- ============================= -->
+<img src="assets/images/image11.jpg" class="card-img-top" alt="Chandeliers" style="width:100%">
+<section id="home" class="py-5 bg-dark text-light position-relative">
+  <div class="container" style="margin-top:1px">
+    <div class="row align-items-center">
+
+      <!-- LEFT SIDE — TEXT + BUTTONS + COLLECTIONS -->
+      <div class="col-lg-7">
+
+        <!-- Hero Text -->
+        <h1 class="display-5 fw-bold mb-3">
+          Illuminate your space with handcrafted luxury
+        </h1>
+
+        <p class="lead mb-4">
+          Our collections blend timeless design with modern lighting technology.
+        </p>
+
+        <!-- Buttons -->
+        <div class="d-flex gap-3 mb-5">
+          <a class="btn btn-warning btn-lg" href="#collections">View Collections</a>
+          <a class="btn btn-outline-light btn-lg" href="#gallery">Explore Gallery</a>
+        </div>
+
+        <!-- COLLECTIONS -->
+        <div id="collections" class="row g-4">
+
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="card bg-light h-100 shadow-sm">
+              <img src="assets/images/image2.jpg" class="card-img-top" alt="Chandeliers">
+              <div class="card-body">
+                <h6 class="fw-bold mb-1">Grand Chandeliers</h6>
+                <p class="text-muted small mb-0">Statement pieces for foyers & dining</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div class="card bg-light h-100 shadow-sm">
+              <img src="assets/images/image6.jpg" class="card-img-top" alt="Pendants">
+              <div class="card-body">
+                <h6 class="fw-bold mb-1">Elegant Pendants</h6>
+                <p class="text-muted small mb-0">Perfect for kitchens & islands</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-4">
+            <div class="card bg-light h-100 shadow-sm">
+              <img src="assets/images/image7.jpg" class="card-img-top" alt="Wall Sconces">
+              <div class="card-body">
+                <h6 class="fw-bold mb-1">Wall Sconces</h6>
+                <p class="text-muted small mb-0">Ambient accent lighting</p>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- End collections -->
+
+      </div><!-- End col-lg-7 -->
+
+
+
+      <!-- RIGHT SIDE — SHOWROOM CARD -->
+      <div class="col-lg-5 mt-5 mt-lg-0">
+        <div class="card bg-light text-dark shadow-lg border-0 p-4">
+
+          <div class="d-flex align-items-center mb-3">
+            <div style="width:72px;height:72px;border-radius:12px;
+              background:linear-gradient(135deg,var(--accent),var(--accent-2));
+              display:flex;align-items:center;justify-content:center;
+              font-family:'Playfair Display';font-weight:700;color:#111;">
+              LL
+            </div>
+            <div class="ms-3">
+              <h5 class="fw-bold mb-1">Showroom Exclusive</h5>
+              <p class="text-muted mb-0">Private consultations available</p>
+            </div>
+          </div>
+
+          <hr>
+
+          <ul class="list-unstyled">
+            <li class="mb-3">
+              <strong>Design Consultation</strong>
+              <p class="text-muted small mb-0">Free on your first purchase</p>
+            </li>
+            <li class="mb-3">
+              <strong>Warranty</strong>
+              <p class="text-muted small mb-0">5-year limited warranty</p>
+            </li>
+            <li>
+              <strong>Custom Finishes</strong>
+              <p class="text-muted small mb-0">Brass • Nickel • Matte Black</p>
+            </li>
+          </ul>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <section id="about" class="two-col" >
+      <div>
+        <div class="card">
+          <h2 style="font-size:28px;margin-bottom:8px">About Luxury Lighting</h2>
+          <p class="muted">Founded with a passion for refined materials and precision craftsmanship, <br> Luxury Lighting produces lighting fixtures that balance form and function <br> engineered for performance and finished with artisanal detail.</p>
+
+          <div class="quality-list">
+            <div class="quality-item"><div class="chip"></div><div><strong>Materials</strong><div class="muted">Solid brass, hand-blown glass & premium textiles.</div></div></div>
+            <div class="quality-item"><div class="chip"></div><div><strong>Engineering</strong><div class="muted">Dimmable LED drivers, CRI & energy efficiency standards.</div></div></div>
+            <div class="quality-item"><div class="chip"></div><div><strong>Craft</strong><div class="muted">Small-batch production, meticulous finishing & QC.</div></div></div>
+          </div>
+
+          <h3 style="margin-top:16px">Why choose us?</h3>
+          <ul class="muted">
+            <li>Timeless design with modern performance</li>
+            <li>Personalized service and design guidance</li>
+            <li>Commitment to sustainable and durable materials</li>
+          </ul>
+        </div>
+      
+        <h3 style="margin-top:18px">Latest from our blog</h3>
+        <div id="blog" class="posts">
+          <article class="post">
+            <h3>Layering Light in Modern Homes</h3>
+            <p class="muted">How to mix ambient, task, and accent lighting for depth and comfort.</p>
+          </article>
+
+          <article class="post">
+            <h3>Choosing Finishes that Last</h3>
+            <p class="muted">A short guide to finish durability and care for luxury fixtures.</p>
+          </article>
+
+          <article class="post">
+            <h3>Trends: Warm Minimalism</h3>
+            <p class="muted">Why warm tones and soft silhouettes are taking center stage.</p>
+          </article>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3 style="margin-top:0">Product Quality Standards</h3>
+          <p class="muted">All fixtures pass internal QA: electrical<br> safety tests, finish adhesion, and light output checks.<br> We prioritize CRI & color temperature options to suit interior palettes.</p>
+
+          <div style="margin-top:10px">
+            <strong>Certifications</strong>
+            <div class="muted">UL / CE where applicable, RoHS compliant components</div>
+          </div>
+
+          <div style="margin-top:12px">
+            <strong>Custom Projects</strong>
+            <div class="muted">We work with architects & designers for bespoke installations.</div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px;text-align:center">
+          <div class="muted">Showroom Hours</div>
+          <div style="font-weight:700;margin-top:6px">Mon - Sat: 10:00 — 18:00</div>
+          <div style="margin-top:8px"><button class="btn" onclick="scrollToSection('contact')">Get Directions</button></div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="gallery" class="container mt-5">
+  <h2 class="fs-3" al>Gallery and Room Setups</h2>
+  <p class="muted">High-quality photos of fixtures in real interiors.</p>
+
+  <div class="row g-3 mt-3">
+
+    <!-- Image 1 -->
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="card shadow-sm border-0">
+        <img src="assets/images/image3.jpg" class="img-fluid rounded" alt="living room" data-large>
+      </div>
+    </div>
+
+    <!-- Image 2 -->
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="card shadow-sm border-0">
+        <img src="assets/images/image4.jpg" class="img-fluid rounded" alt="dining room" data-large>
+      </div>
+    </div>
+
+    <!-- Image 3 -->
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="card shadow-sm border-0">
+        <img src="assets/images/image5.jpg" class="img-fluid rounded" alt="bedroom" data-large>
+      </div>
+    </div>
+
+    <!-- Image 4 -->
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="card shadow-sm border-0">
+        <img src="assets/images/image6.jpg" class="img-fluid rounded" alt="entry" data-large>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========================= -->
+<!--      BLOG / NEWS PAGE     -->
+<!-- ========================= -->
+
+<section id="blog" style="margin-top:40px">
+  <h2 style="font-size:24px">Blog & News</h2>
+  <p class="muted">Interior design tips • New arrivals • Lighting trends</p>
+
+  <div class="blog-grid" style="margin-top:18px; margin-bottom: 200px;">
+
+    <!-- BLOG 1 -->
+    <div class="blog-card">
+      <img src="assets/images/image10.jpg" alt="">
+      <h3>Top 7 Interior Design Tips for Luxury Homes</h3>
+      <p>Expert advice on colors, styling, and lighting placement for premium interiors.</p>
+      <a href="#" class="blog-link">Read More →</a>
+    </div>
+
+    <!-- BLOG 2 -->
+    <div class="blog-card">
+      <img src="assets/images/image9.jpg" alt="">
+      <h3>New Arrivals: 2025 Premium Lighting Collection</h3>
+      <p>Explore our latest chandeliers, pendants, and designer wall lamps.</p>
+      <a href="#" class="blog-link">Explore Collection →</a>
+    </div>
+
+    <!-- BLOG 3 -->
+    <div class="blog-card">
+      <img src="assets/images/image8.jpg" alt="">
+      <h3>Lighting Trends 2025 – What Designers Recommend</h3>
+      <p>Learn about warm tones, minimalist shapes, and layered lighting trends.</p>
+      <a href="#" class="blog-link">View Trends →</a>
+    </div>
+
+  </div>
+</section>
+
+   <section id="contact" style="margin-top:26px">
+  <h2 style="text-align:center;">Showroom and Contact</h2>
+         <img src="assets/images/image2.jpg" style="vertical-align: middle;">
+  <div class="contact-grid" style="margin-top:300px">
+    <div>
+      <div class="card">
+
+        <!-- ⭐ Added Image (Top of Form) -->
+        <div class="contact-img-wrapper">
+          <img src="assets/images/image2.jpg" alt="Contact Banner" class="contact-top-img">
+        </div>
+        <!-- ⭐ End Image -->
+
+        <form id="contactForm" onsubmit="return handleForm(event)">
+          <label for="name">Full name</label>
+          <input id="name" name="name" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" placeholder="luxurylighting@gmail.com" required>
+
+          <label for="phone">Phone / WhatsApp</label>
+          <input id="phone" name="phone" placeholder="+251-951135550">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us " required></textarea>
+
+          <div style="display:flex;gap:10px;margin-top:12px;align-items:center">
+            <button type="submit" class="cta">Submit</button>
+            <div class="muted" id="formStatus"></div>
+          </div>
+        </form>
+
+        <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:14px 0">
+        <div class="muted">Phone: +251-951135550<br>Email: degaga@gmail.com<br>WhatsApp: +251-954949822</div>
+
+      </div>
+    </div>
+
+    <aside>
+      <div class="card" style="height:100%">
+        <h3 style="margin-top:0">Showroom</h3>
+        <div class="muted">Gelan Guda Tower<br>Furi Shaggar city</div>
+        <div style="margin-top:12px">
+       <iframe
+  src="https://maps.google.com/maps?q=Gelan%20Guda%20Tower%2C%20Furi%20Shaggar%20City&output=embed"
+  width="100%"
+  height="260"
+  style="border:0;border-radius:10px"
+  allowfullscreen
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:20px; padding: 10px;
+      flex-wrap:wrap">
+        <div>
+          <strong>Luxury Lighting</strong>
+          <div class="muted">© <span id="year"></span> Luxury Lighting. All rights reserved.</div>
+        </div>
+       <div class="muted">
+  <a href="https://instagram.com" target="_blank">Instagram</a> 
+  <a href="https://facebook.com" target="_blank">Facebook</a> 
+  <a href="https://www.tiktok.com" target="_blank">TikTok</a>
+</div>
+
+      </div>
+    </footer>
+  </div>
+
+  <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+    <img src="" alt="">
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-zlY4DYYcKyM7h8fVQ52Y7D+T3ENhMCW5cT8yV5+eI1bS3eZx3bOGiO0zMZ8B7fAi" crossorigin="anonymous"></script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
